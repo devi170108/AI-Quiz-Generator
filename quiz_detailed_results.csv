@@ -1,0 +1,16 @@
+Question No.,Question,Your Answer,Your Selected Option,Correct Answer,Correct Option,Result,Explanation
+1,What is the primary difference between a for loop and a while loop in Python?,A,"A for loop is used for sequential traversal, while a while loop repeats as long as a condition remains true.",A,"A for loop is used for sequential traversal, while a while loop repeats as long as a condition remains true.",Correct,"For loops are designed for iterating over sequences, while while loops execute a block of code based on a boolean condition."
+2,"What will be the output of the following code snippet? 
+for i in range(1, 6, 2):
+    print(i, end=' ')",B,1 3 5,B,1 3 5,Correct,"The range(start, stop, step) function starts at 1, stops before 6, and increments by 2, producing 1, 3, and 5."
+3,Which statement is used to exit the current loop prematurely in Python?,C,break,C,break,Correct,The break statement immediately terminates the innermost enclosing loop.
+4,What is the purpose of the else clause in a Python for or while loop?,B,"It executes after the loop finishes normally, without encountering a break statement.",B,"It executes after the loop finishes normally, without encountering a break statement.",Correct,"The else block runs after the loop condition becomes false or the iterable is exhausted, unless a break statement terminates the loop."
+5,What does the continue statement do inside a loop?,C,Skips the rest of the current iteration and proceeds to the next iteration.,C,Skips the rest of the current iteration and proceeds to the next iteration.,Correct,The continue statement skips the remaining code inside the current loop iteration and moves directly to the next iteration.
+6,"How many times will the following while loop execute?
+x = 5
+while x > 0:
+    x -= 2",B,3 times,B,3 times,Correct,X starts at 5. Iteration 1: x becomes 3. Iteration 2: x becomes 1. Iteration 3: x becomes -1. The loop runs 3 times.
+7,Which of the following functions is best suited for iterating over a list while keeping track of the index of each element?,C,enumerate(),C,enumerate(),Correct,"The enumerate() function adds a counter to an iterable, returning both the index and the value during iteration."
+8,What is the result of using range(0) in a for loop?,C,The loop body will not execute at all.,C,The loop body will not execute at all.,Correct,"range(0) produces an empty sequence, so a loop iterating over it will not execute its body."
+9,What happens if you modify a list while iterating over it directly using a for loop?,B,It can lead to unpredictable behavior or skipped elements due to shifting indices.,B,It can lead to unpredictable behavior or skipped elements due to shifting indices.,Correct,"Modifying a collection while iterating over it directly alters its size and indices, often causing elements to be skipped or logical errors."
+10,"How can you iterate over two lists, list_a and list_b, simultaneously in parallel using a for loop?",D,"for a, b in zip(list_a, list_b):",D,"for a, b in zip(list_a, list_b):",Correct,"The zip() function aggregates elements from multiple iterables, allowing parallel iteration in a for loop."
